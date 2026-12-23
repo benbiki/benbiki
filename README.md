@@ -1,11 +1,16 @@
+<div align="center">
+
 # Hi, I'm benbiki 👋
 
-### Software Engineering Student | 1337 Coding School
+### Software Engineering Student @ 1337
 
-I'm a software engineering student passionate about programming, problem-solving, and understanding how software works at a low level.
+C Programming | Algorithms | Linux
 
-Currently focused on C programming, algorithms, data structures, and memory management through the 1337 Common Core curriculum.
+<img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white">
+<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black">
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white">
 
+</div>
 ## 👨‍💻 About Me
 
 - 🎓 Software Engineering student at 1337.
